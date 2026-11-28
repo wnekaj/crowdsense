@@ -1337,6 +1337,18 @@ var CS_QUESTIONS = [
     // Same poll as Friday's.
     source: "PF Global poll of 2,010 UK adults, 3 December 2024",
     teaser: "How many Brits have a strong network of friends?"
+  },
+  {
+    date: "2026-11-29",  // Day 133
+    question: "What percentage of Brits support cameras that track car number plates, including their own, to catch criminals?",
+    answer: 56,
+    // "Would you support or oppose installing advanced cameras that track
+    // people's car number plates, including your own, in order to catch
+    // criminals and track suspects for crime?" Total column: strongly
+    // support 21 + support 35. Neither 20, oppose 9, strongly oppose 8,
+    // don't know 6. Public First for Politico (UK).
+    source: "PF Global poll of 2,028 UK adults, 13–15 September 2026",
+    teaser: "Would you let cameras track your number plate?"
   }
 
   /* ---------- SPARES (verified, unscheduled — slot in when needed) ----------
