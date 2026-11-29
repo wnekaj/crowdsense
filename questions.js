@@ -1349,6 +1349,17 @@ var CS_QUESTIONS = [
     // don't know 6. Public First for Politico (UK).
     source: "PF Global poll of 2,028 UK adults, 13–15 September 2026",
     teaser: "Would you let cameras track your number plate?"
+  },
+  {
+    date: "2026-11-30",  // Day 134
+    question: "What percentage of Brits correctly worked out when a train leaving at 14:35 would arrive after a 1 hour 35 minute journey?",
+    answer: 83,
+    // "A train leaves at 14:35. The journey takes 1 hour and 35 minutes.
+    // What time will the train arrive at its destination?" Total column:
+    // 16:10 (right) 83; 16:15 6; 16:00 5; 16:20 4; don't know 2. Richmond
+    // Project poll, as for the 15% tip question.
+    source: "PF Global poll of 8,021 UK adults, 3–16 October 2025",
+    teaser: "How many Brits can work out when the train gets in?"
   }
 
   /* ---------- SPARES (verified, unscheduled — slot in when needed) ----------
