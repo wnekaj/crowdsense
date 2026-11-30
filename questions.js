@@ -1360,6 +1360,16 @@ var CS_QUESTIONS = [
     // Project poll, as for the 15% tip question.
     source: "PF Global poll of 8,021 UK adults, 3–16 October 2025",
     teaser: "How many Brits can work out when the train gets in?"
+  },
+  {
+    date: "2026-12-01",  // Day 135
+    question: "What percentage of Brits think food made in the UK is safer than food made in China?",
+    answer: 68,
+    // "Which of the following comes closest to your view?" Total column:
+    // food made in the UK is safer 68; food made in China is safer 6;
+    // equally safe 13; don't know 13. Public First for Politico (UK).
+    source: "PF Global poll of 2,028 UK adults, 13–15 September 2026",
+    teaser: "How many Brits trust UK food over Chinese food?"
   }
 
   /* ---------- SPARES (verified, unscheduled — slot in when needed) ----------
